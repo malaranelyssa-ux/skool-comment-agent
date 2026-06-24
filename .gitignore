@@ -1,0 +1,40 @@
+# Environment / secrets
+.env
+*.txt
+!requirements*.txt
+
+# Skool auth cookie (keep this out of git!)
+skool_cookie_header.txt
+cookie*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp output
+/tmp/
+*.json
+!package*.json
+!tsconfig*.json
